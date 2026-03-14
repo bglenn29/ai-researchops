@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables - NEVER share this
+.env
+
+# Vector database - rebuilds automatically
+backend/chroma_db/
+
+# Node modules
+frontend/node_modules/
+frontend/build/
+
+# Mac system files
+.DS_Store
